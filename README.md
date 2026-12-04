@@ -8,9 +8,15 @@
 
 I develop embedded software for EV charging systems, from MCU drivers and RTOS applications to charging protocols and hardware security. My public work brings together protocol experiments, portable C middleware, signal-analysis tools, and practical build automation.
 
-**Start here:** [PLC-PHY-Lab](https://github.com/Elsa-is-My-Muse/PLC-PHY-Lab) · [VDV 261 / V2ICP](https://github.com/Elsa-is-My-Muse/v2icp-lab) · [SE050E middleware](https://github.com/Elsa-is-My-Muse/se050e-crypto-middleware) · [Keil Builder](https://github.com/Elsa-is-My-Muse/keil_builder) · [Full project directory](#repository-directory)
+**Start here:** [Crypto Whale Monitor](https://github.com/Elsa-is-My-Muse/crypto-whale-monitor) · [PLC-PHY-Lab](https://github.com/Elsa-is-My-Muse/PLC-PHY-Lab) · [VDV 261 / V2ICP](https://github.com/Elsa-is-My-Muse/v2icp-lab) · [SE050E middleware](https://github.com/Elsa-is-My-Muse/se050e-crypto-middleware) · [Keil Builder](https://github.com/Elsa-is-My-Muse/keil_builder) · [Full project directory](#repository-directory)
 
 ## Featured projects
+
+### [Crypto Whale Monitor](https://github.com/Elsa-is-My-Muse/crypto-whale-monitor)
+
+A self-hosted **on-chain transaction intelligence system** built with **Python / FastAPI, Vue 3 / TypeScript, PostgreSQL, Redis and Docker Compose**. Connects to the official Whale Alert WebSocket, preserves transaction evidence, distinguishes observed exchange flows and stablecoin events, and delivers Telegram alerts through a durable retryable outbox. Includes watchlists, transaction-mediated address graphs, and explicitly uncalibrated attention scoring.
+
+[Source & quick start](https://github.com/Elsa-is-My-Muse/crypto-whale-monitor#readme) · [中文文档](https://github.com/Elsa-is-My-Muse/crypto-whale-monitor/blob/main/README.zh-CN.md) · [Architecture & coverage](https://github.com/Elsa-is-My-Muse/crypto-whale-monitor/blob/main/docs/DATA_AND_LIMITATIONS.md) · [CI](https://github.com/Elsa-is-My-Muse/crypto-whale-monitor/actions/workflows/ci.yml)
 
 ### [PLC-PHY-Lab](https://github.com/Elsa-is-My-Muse/PLC-PHY-Lab)
 
@@ -45,10 +51,11 @@ A **Python command-line tool for Keil MDK builds on Windows**. Automates project
 | PLC & signal analysis | HomePlug Green PHY, CP–PE, HackRF, GNU Radio, Python IQ analysis · [PLC-PHY-Lab](https://github.com/Elsa-is-My-Muse/PLC-PHY-Lab) |
 | Cryptography | SE050E, PSA Crypto, Mbed TLS, keys and certificates · [Crypto middleware](https://github.com/Elsa-is-My-Muse/se050e-crypto-middleware) |
 | Build & verification | Python, CMake, GCC / Clang, GitHub Actions, host-based tests · [Keil Builder](https://github.com/Elsa-is-My-Muse/keil_builder) |
+| On-chain data systems | Python, FastAPI, PostgreSQL, Redis, Vue 3, Docker Compose · [Crypto Whale Monitor](https://github.com/Elsa-is-My-Muse/crypto-whale-monitor) |
 
 ## Repository directory
 
-As of **2026-11-26**: **43 public repositories**, including **7 standalone repositories** (with this profile) and **36 forks**.
+As of **2026-12-04**: **44 public repositories**, including **8 standalone repositories** (with this profile) and **36 forks**.
 
 [All repositories](https://github.com/Elsa-is-My-Muse?tab=repositories) · [Standalone repositories](https://github.com/Elsa-is-My-Muse?tab=repositories&type=source) · [Forks](https://github.com/Elsa-is-My-Muse?tab=repositories&type=fork)
 
@@ -56,6 +63,7 @@ As of **2026-11-26**: **43 public repositories**, including **7 standalone repos
 
 | Repository | Purpose & status |
 | --- | --- |
+| [crypto-whale-monitor](https://github.com/Elsa-is-My-Muse/crypto-whale-monitor) | Self-hosted whale monitoring, observed exchange/stablecoin analytics, watchlists, and durable Telegram notifications. |
 | [PLC-PHY-Lab](https://github.com/Elsa-is-My-Muse/PLC-PHY-Lab) | HomePlug Green PHY / CP–PE learning lab: GNU Radio flows, offline IQ analysis, and experiment notes. |
 | [v2icp-lab](https://github.com/Elsa-is-My-Muse/v2icp-lab) | VDV 261 / V2ICP experiments with a local EVCC, encrypted-byte relay, backend, and browser dashboard. |
 | [se050e-crypto-middleware](https://github.com/Elsa-is-My-Muse/se050e-crypto-middleware) | Portable NXP SE050E cryptographic middleware with PSA Crypto / Mbed TLS integration. |

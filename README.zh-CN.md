@@ -8,9 +8,15 @@
 
 我从事 EV 充电系统的嵌入式软件开发，工作涉及 MCU 驱动、RTOS 应用、充电协议与硬件安全。公开项目围绕协议实验、可移植 C 中间件、信号分析工具和构建自动化展开。
 
-**快速入口：** [PLC-PHY-Lab](https://github.com/Elsa-is-My-Muse/PLC-PHY-Lab) · [VDV 261 / V2ICP](https://github.com/Elsa-is-My-Muse/v2icp-lab) · [SE050E 中间件](https://github.com/Elsa-is-My-Muse/se050e-crypto-middleware) · [Keil Builder](https://github.com/Elsa-is-My-Muse/keil_builder) · [完整项目目录](#完整仓库目录)
+**快速入口：** [Crypto Whale Monitor](https://github.com/Elsa-is-My-Muse/crypto-whale-monitor) · [PLC-PHY-Lab](https://github.com/Elsa-is-My-Muse/PLC-PHY-Lab) · [VDV 261 / V2ICP](https://github.com/Elsa-is-My-Muse/v2icp-lab) · [SE050E 中间件](https://github.com/Elsa-is-My-Muse/se050e-crypto-middleware) · [Keil Builder](https://github.com/Elsa-is-My-Muse/keil_builder) · [完整项目目录](#完整仓库目录)
 
 ## 重点项目
+
+### [Crypto Whale Monitor](https://github.com/Elsa-is-My-Muse/crypto-whale-monitor)
+
+可自部署的 **链上资金情报系统**，采用 **Python / FastAPI、Vue 3 / TypeScript、PostgreSQL、Redis 与 Docker Compose**。接入 Whale Alert 官方 WebSocket，保留交易证据，区分已观察到的交易所资金流向和稳定币事件，通过持久化队列提供可重试的 Telegram 通知。支持观察地址、以实际交易为中介的地址图谱，以及明确标记为未校准的启发式关注评分。
+
+[源码与中文说明](https://github.com/Elsa-is-My-Muse/crypto-whale-monitor/blob/main/README.zh-CN.md) · [部署与运维](https://github.com/Elsa-is-My-Muse/crypto-whale-monitor/blob/main/docs/DEPLOYMENT.md) · [数据来源与覆盖局限](https://github.com/Elsa-is-My-Muse/crypto-whale-monitor/blob/main/docs/DATA_AND_LIMITATIONS.md) · [CI](https://github.com/Elsa-is-My-Muse/crypto-whale-monitor/actions/workflows/ci.yml)
 
 ### [PLC-PHY-Lab](https://github.com/Elsa-is-My-Muse/PLC-PHY-Lab)
 
@@ -45,10 +51,11 @@
 | PLC 与信号分析 | HomePlug Green PHY、CP–PE、HackRF、GNU Radio、Python IQ 分析 · [PLC-PHY-Lab](https://github.com/Elsa-is-My-Muse/PLC-PHY-Lab) |
 | 密码学与安全芯片 | SE050E、PSA Crypto、Mbed TLS、密钥与证书 · [密码学中间件](https://github.com/Elsa-is-My-Muse/se050e-crypto-middleware) |
 | 构建与验证 | Python、CMake、GCC / Clang、GitHub Actions、主机端测试 · [Keil Builder](https://github.com/Elsa-is-My-Muse/keil_builder) |
+| 链上数据系统 | Python、FastAPI、PostgreSQL、Redis、Vue 3、Docker Compose · [Crypto Whale Monitor](https://github.com/Elsa-is-My-Muse/crypto-whale-monitor) |
 
 ## 完整仓库目录
 
-截至 **2026-11-26**，共有 **43 个公开仓库**：**7 个非 Fork 仓库**（含个人主页）和 **36 个 Fork 仓库**。
+截至 **2026-12-04**，共有 **44 个公开仓库**：**8 个非 Fork 仓库**（含个人主页）和 **36 个 Fork 仓库**。
 
 [查看全部仓库](https://github.com/Elsa-is-My-Muse?tab=repositories) · [查看非 Fork 仓库](https://github.com/Elsa-is-My-Muse?tab=repositories&type=source) · [查看 Fork 仓库](https://github.com/Elsa-is-My-Muse?tab=repositories&type=fork)
 
@@ -56,6 +63,7 @@
 
 | 仓库 | 内容与状态 |
 | --- | --- |
+| [crypto-whale-monitor](https://github.com/Elsa-is-My-Muse/crypto-whale-monitor) | 自部署巨鲸监控、观察型资金流向与稳定币分析、地址追踪及可恢复的 Telegram 通知。 |
 | [PLC-PHY-Lab](https://github.com/Elsa-is-My-Muse/PLC-PHY-Lab) | HomePlug Green PHY / CP–PE 学习实验室：GNU Radio 流程、离线 IQ 分析与实验记录。 |
 | [v2icp-lab](https://github.com/Elsa-is-My-Muse/v2icp-lab) | VDV 261 / V2ICP 实验：本地 EVCC、加密字节中继、模拟后台与浏览器仪表盘。 |
 | [se050e-crypto-middleware](https://github.com/Elsa-is-My-Muse/se050e-crypto-middleware) | 可移植的 NXP SE050E 密码学中间件与 PSA Crypto / Mbed TLS 集成。 |
