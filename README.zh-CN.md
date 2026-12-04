@@ -8,9 +8,17 @@
 
 我从事 EV 充电系统的嵌入式软件开发，工作涉及 MCU 驱动、RTOS 应用、充电协议与硬件安全。公开项目围绕协议实验、可移植 C 中间件、信号分析工具和构建自动化展开。
 
-**快速入口：** [Crypto Whale Monitor](https://github.com/Elsa-is-My-Muse/crypto-whale-monitor) · [PLC-PHY-Lab](https://github.com/Elsa-is-My-Muse/PLC-PHY-Lab) · [VDV 261 / V2ICP](https://github.com/Elsa-is-My-Muse/v2icp-lab) · [SE050E 中间件](https://github.com/Elsa-is-My-Muse/se050e-crypto-middleware) · [Keil Builder](https://github.com/Elsa-is-My-Muse/keil_builder) · [完整项目目录](#完整仓库目录)
+**快速入口：** [MuseCAN Studio](https://github.com/Elsa-is-My-Muse/muse-can) · [Crypto Whale Monitor](https://github.com/Elsa-is-My-Muse/crypto-whale-monitor) · [PLC-PHY-Lab](https://github.com/Elsa-is-My-Muse/PLC-PHY-Lab) · [VDV 261 / V2ICP](https://github.com/Elsa-is-My-Muse/v2icp-lab) · [SE050E 中间件](https://github.com/Elsa-is-My-Muse/se050e-crypto-middleware) · [Keil Builder](https://github.com/Elsa-is-My-Muse/keil_builder) · [完整项目目录](#完整仓库目录)
 
 ## 重点项目
+
+### [MuseCAN Studio](https://github.com/Elsa-is-My-Muse/muse-can)
+
+原创**中英文特斯拉车主控制台与 CAN 分析工作台**，提供 13 项车主控制命令、离线模拟、DBC 解码、信号曲线和可复现的导出。实车操作通过 Tesla 官方 Fleet API 与 HTTPS 签名代理完成。**当前为预览版，实车兼容性尚待车主验证。**
+
+[在线体验](https://elsa-is-my-muse.github.io/muse-can/) · [源码与上手](https://github.com/Elsa-is-My-Muse/muse-can#readme) · [中文文档](https://github.com/Elsa-is-My-Muse/muse-can/blob/main/README.zh-CN.md) · [下载](https://github.com/Elsa-is-My-Muse/muse-can/releases) · [接入自己的特斯拉](https://github.com/Elsa-is-My-Muse/muse-can/blob/main/docs/tesla.zh-CN.md)
+
+[![MuseCAN Studio 特斯拉控制台——模拟车辆](assets/musecan-console.png)](https://elsa-is-my-muse.github.io/muse-can/)
 
 ### [Crypto Whale Monitor](https://github.com/Elsa-is-My-Muse/crypto-whale-monitor)
 
@@ -51,11 +59,12 @@
 | PLC 与信号分析 | HomePlug Green PHY、CP–PE、HackRF、GNU Radio、Python IQ 分析 · [PLC-PHY-Lab](https://github.com/Elsa-is-My-Muse/PLC-PHY-Lab) |
 | 密码学与安全芯片 | SE050E、PSA Crypto、Mbed TLS、密钥与证书 · [密码学中间件](https://github.com/Elsa-is-My-Muse/se050e-crypto-middleware) |
 | 构建与验证 | Python、CMake、GCC / Clang、GitHub Actions、主机端测试 · [Keil Builder](https://github.com/Elsa-is-My-Muse/keil_builder) |
+| 车辆控制与 CAN 分析 | Tesla Fleet API、官方签名代理、DBC 解码、JavaScript、Python · [MuseCAN Studio](https://github.com/Elsa-is-My-Muse/muse-can) |
 | 链上数据系统 | Python、FastAPI、PostgreSQL、Redis、Vue 3、Docker Compose · [Crypto Whale Monitor](https://github.com/Elsa-is-My-Muse/crypto-whale-monitor) |
 
 ## 完整仓库目录
 
-截至 **2026-12-04**，共有 **44 个公开仓库**：**8 个非 Fork 仓库**（含个人主页）和 **36 个 Fork 仓库**。
+截至 **2026-12-04**，共有 **45 个公开仓库**：**9 个非 Fork 仓库**（含个人主页）和 **36 个 Fork 仓库**。
 
 [查看全部仓库](https://github.com/Elsa-is-My-Muse?tab=repositories) · [查看非 Fork 仓库](https://github.com/Elsa-is-My-Muse?tab=repositories&type=source) · [查看 Fork 仓库](https://github.com/Elsa-is-My-Muse?tab=repositories&type=fork)
 
@@ -63,6 +72,7 @@
 
 | 仓库 | 内容与状态 |
 | --- | --- |
+| [muse-can](https://github.com/Elsa-is-My-Muse/muse-can) | 中英文特斯拉控制台、官方接口本地桥与 CAN/DBC 分析；预览版，实车兼容性待验证。 |
 | [crypto-whale-monitor](https://github.com/Elsa-is-My-Muse/crypto-whale-monitor) | 自部署巨鲸监控、观察型资金流向与稳定币分析、地址追踪及可恢复的 Telegram 通知。 |
 | [PLC-PHY-Lab](https://github.com/Elsa-is-My-Muse/PLC-PHY-Lab) | HomePlug Green PHY / CP–PE 学习实验室：GNU Radio 流程、离线 IQ 分析与实验记录。 |
 | [v2icp-lab](https://github.com/Elsa-is-My-Muse/v2icp-lab) | VDV 261 / V2ICP 实验：本地 EVCC、加密字节中继、模拟后台与浏览器仪表盘。 |
@@ -160,4 +170,4 @@
 
 欢迎围绕技术问题、集成反馈或合作想法，在对应项目中发起 Issue：
 
-[PLC-PHY-Lab](https://github.com/Elsa-is-My-Muse/PLC-PHY-Lab/issues) · [V2ICP Lab](https://github.com/Elsa-is-My-Muse/v2icp-lab/issues) · [SE050E 中间件](https://github.com/Elsa-is-My-Muse/se050e-crypto-middleware/issues) · [Keil Builder](https://github.com/Elsa-is-My-Muse/keil_builder/issues)
+[MuseCAN Studio](https://github.com/Elsa-is-My-Muse/muse-can/issues) · [PLC-PHY-Lab](https://github.com/Elsa-is-My-Muse/PLC-PHY-Lab/issues) · [V2ICP Lab](https://github.com/Elsa-is-My-Muse/v2icp-lab/issues) · [SE050E 中间件](https://github.com/Elsa-is-My-Muse/se050e-crypto-middleware/issues) · [Keil Builder](https://github.com/Elsa-is-My-Muse/keil_builder/issues)
