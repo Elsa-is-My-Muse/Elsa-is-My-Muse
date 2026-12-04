@@ -22,9 +22,9 @@
 
 ### [Crypto Whale Monitor](https://github.com/Elsa-is-My-Muse/crypto-whale-monitor)
 
-可自部署的 **链上资金情报系统**，采用 **Python / FastAPI、Vue 3 / TypeScript、PostgreSQL、Redis 与 Docker Compose**。接入 Whale Alert 官方 WebSocket，保留交易证据，区分已观察到的交易所资金流向和稳定币事件，通过持久化队列提供可重试的 Telegram 通知。支持观察地址、以实际交易为中介的地址图谱，以及明确标记为未校准的启发式关注评分。
+可自部署的 **链上资金情报系统**，采用 **Python / FastAPI、Vue 3 / TypeScript、PostgreSQL、Redis 与 Docker Compose**。接入 Whale Alert 官方 WebSocket，保留交易证据，区分已观察到的交易所资金流向和稳定币事件，通过持久化队列提供可重试的 Telegram 通知。支持观察地址、以实际交易为中介的地址图谱，以及明确标记为未校准的启发式关注评分。新增中英文界面、一键告警规则和免密钥的浏览器演示，先体验再部署；演示仅使用合成样本。
 
-[源码与中文说明](https://github.com/Elsa-is-My-Muse/crypto-whale-monitor/blob/main/README.zh-CN.md) · [部署与运维](https://github.com/Elsa-is-My-Muse/crypto-whale-monitor/blob/main/docs/DEPLOYMENT.md) · [数据来源与覆盖局限](https://github.com/Elsa-is-My-Muse/crypto-whale-monitor/blob/main/docs/DATA_AND_LIMITATIONS.md) · [CI](https://github.com/Elsa-is-My-Muse/crypto-whale-monitor/actions/workflows/ci.yml)
+[免密钥在线体验](https://Elsa-is-My-Muse.github.io/crypto-whale-monitor/) · [源码与中文说明](https://github.com/Elsa-is-My-Muse/crypto-whale-monitor/blob/main/README.zh-CN.md) · [部署与运维](https://github.com/Elsa-is-My-Muse/crypto-whale-monitor/blob/main/docs/DEPLOYMENT.md) · [数据来源与覆盖局限](https://github.com/Elsa-is-My-Muse/crypto-whale-monitor/blob/main/docs/DATA_AND_LIMITATIONS.md) · [CI](https://github.com/Elsa-is-My-Muse/crypto-whale-monitor/actions/workflows/ci.yml)
 
 ### [PLC-PHY-Lab](https://github.com/Elsa-is-My-Muse/PLC-PHY-Lab)
 

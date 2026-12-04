@@ -22,9 +22,9 @@ An original **English/Chinese Tesla owner console and CAN analysis workspace**, 
 
 ### [Crypto Whale Monitor](https://github.com/Elsa-is-My-Muse/crypto-whale-monitor)
 
-A self-hosted **on-chain transaction intelligence system** built with **Python / FastAPI, Vue 3 / TypeScript, PostgreSQL, Redis and Docker Compose**. Connects to the official Whale Alert WebSocket, preserves transaction evidence, distinguishes observed exchange flows and stablecoin events, and delivers Telegram alerts through a durable retryable outbox. Includes watchlists, transaction-mediated address graphs, and explicitly uncalibrated attention scoring.
+A self-hosted **on-chain transaction intelligence system** built with **Python / FastAPI, Vue 3 / TypeScript, PostgreSQL, Redis and Docker Compose**. Connects to the official Whale Alert WebSocket, preserves transaction evidence, distinguishes observed exchange flows and stablecoin events, and delivers Telegram alerts through a durable retryable outbox. Includes watchlists, transaction-mediated address graphs, and explicitly uncalibrated attention scoring. English/Chinese UI, one-click alert recipes and a browser-only synthetic sandbox let visitors try the workflow before deployment.
 
-[Source & quick start](https://github.com/Elsa-is-My-Muse/crypto-whale-monitor#readme) · [中文文档](https://github.com/Elsa-is-My-Muse/crypto-whale-monitor/blob/main/README.zh-CN.md) · [Architecture & coverage](https://github.com/Elsa-is-My-Muse/crypto-whale-monitor/blob/main/docs/DATA_AND_LIMITATIONS.md) · [CI](https://github.com/Elsa-is-My-Muse/crypto-whale-monitor/actions/workflows/ci.yml)
+[Try the demo · no key needed](https://Elsa-is-My-Muse.github.io/crypto-whale-monitor/) · [Source & quick start](https://github.com/Elsa-is-My-Muse/crypto-whale-monitor#readme) · [中文文档](https://github.com/Elsa-is-My-Muse/crypto-whale-monitor/blob/main/README.zh-CN.md) · [Architecture & coverage](https://github.com/Elsa-is-My-Muse/crypto-whale-monitor/blob/main/docs/DATA_AND_LIMITATIONS.md) · [CI](https://github.com/Elsa-is-My-Muse/crypto-whale-monitor/actions/workflows/ci.yml)
 
 ### [PLC-PHY-Lab](https://github.com/Elsa-is-My-Muse/PLC-PHY-Lab)
 
