@@ -1,90 +1,51 @@
-![Elsa — 嵌入式软件、EV 充电通信、PLC / SDR 与安全芯片](assets/profile-banner.svg)
-
 # Elsa · 嵌入式软件工程师
 
-**EV 充电通信 · PLC / SDR 实验 · 安全芯片集成**
+[English](README.md) · **简体中文** · [项目目录](#完整仓库目录) · [Fork 与参考项目](#fork-与参考项目)
 
-[English](README.md) · **简体中文**
+我用 C 和 C++ 开发电动汽车充电系统的固件，工作范围从 MCU 驱动、RTOS 任务到车桩通信协议。调试时，我经常要回答三个问题：波形从哪里开始变化？充电流程卡在哪一步？板子上跑的是哪个版本？这里的许多工具就来自这些问题。
 
-我从事 EV 充电系统的嵌入式软件开发，工作涉及 MCU 驱动、RTOS 应用、充电协议与硬件安全。公开项目围绕协议实验、可移植 C 中间件、信号分析工具和构建自动化展开。
+**在线体验：** [回放兆瓦充电过程](https://elsa-is-my-muse.github.io/MCS/software/demo.html) · [试用模拟特斯拉控制台](https://elsa-is-my-muse.github.io/muse-can/) · [用样本交易测试告警](https://elsa-is-my-muse.github.io/crypto-whale-monitor/)
 
-**快速入口：** [MuseCAN Studio](https://github.com/Elsa-is-My-Muse/muse-can) · [Crypto Whale Monitor](https://github.com/Elsa-is-My-Muse/crypto-whale-monitor) · [PLC-PHY-Lab](https://github.com/Elsa-is-My-Muse/PLC-PHY-Lab) · [VDV 261 / V2ICP](https://github.com/Elsa-is-My-Muse/v2icp-lab) · [SE050E 中间件](https://github.com/Elsa-is-My-Muse/se050e-crypto-middleware) · [Keil Builder](https://github.com/Elsa-is-My-Muse/keil_builder) · [完整项目目录](#完整仓库目录)
-
-## 重点项目
-
-### [MuseCAN Studio](https://github.com/Elsa-is-My-Muse/muse-can)
-
-原创**中英文特斯拉车主控制台与 CAN 分析工作台**，提供 13 项车主控制命令、离线模拟、DBC 解码、信号曲线和可复现的导出。实车操作通过 Tesla 官方 Fleet API 与 HTTPS 签名代理完成。**当前为预览版，实车兼容性尚待车主验证。**
-
-[在线体验](https://elsa-is-my-muse.github.io/muse-can/) · [源码与上手](https://github.com/Elsa-is-My-Muse/muse-can#readme) · [中文文档](https://github.com/Elsa-is-My-Muse/muse-can/blob/main/README.zh-CN.md) · [下载](https://github.com/Elsa-is-My-Muse/muse-can/releases) · [接入自己的特斯拉](https://github.com/Elsa-is-My-Muse/muse-can/blob/main/docs/tesla.zh-CN.md)
-
-[![MuseCAN Studio 特斯拉控制台——模拟车辆](assets/musecan-console.png)](https://elsa-is-my-muse.github.io/muse-can/)
-
-### [Crypto Whale Monitor](https://github.com/Elsa-is-My-Muse/crypto-whale-monitor)
-
-可自部署的 **链上资金情报系统**，采用 **Python / FastAPI、Vue 3 / TypeScript、PostgreSQL、Redis 与 Docker Compose**。接入 Whale Alert 官方 WebSocket，保留交易证据，区分已观察到的交易所资金流向和稳定币事件，通过持久化队列提供可重试的 Telegram 通知。支持观察地址、以实际交易为中介的地址图谱，以及明确标记为未校准的启发式关注评分。新增中英文界面、一键告警规则和免密钥的浏览器演示，先体验再部署；演示仅使用合成样本。
-
-[免密钥在线体验](https://Elsa-is-My-Muse.github.io/crypto-whale-monitor/) · [源码与中文说明](https://github.com/Elsa-is-My-Muse/crypto-whale-monitor/blob/main/README.zh-CN.md) · [部署与运维](https://github.com/Elsa-is-My-Muse/crypto-whale-monitor/blob/main/docs/DEPLOYMENT.md) · [数据来源与覆盖局限](https://github.com/Elsa-is-My-Muse/crypto-whale-monitor/blob/main/docs/DATA_AND_LIMITATIONS.md) · [CI](https://github.com/Elsa-is-My-Muse/crypto-whale-monitor/actions/workflows/ci.yml)
-
-### [PLC-PHY-Lab](https://github.com/Elsa-is-My-Muse/PLC-PHY-Lab)
-
-面向 **HomePlug Green PHY / CP–PE 的学习实验室**，连接射频前端、HackRF One、GNU Radio 与离线 IQ 分析。提供分频段采集流程、合成信号示例与结构化实验记录；标准 HomePlug Green PHY 解码仍是后续目标。
-
-[源码与说明](https://github.com/Elsa-is-My-Muse/PLC-PHY-Lab/blob/main/README.md) · [学习路线](https://github.com/Elsa-is-My-Muse/PLC-PHY-Lab/blob/main/docs/LEARNING_PLAN.md) · [GNU Radio 接入](https://github.com/Elsa-is-My-Muse/PLC-PHY-Lab/blob/main/sdr/README.md) · [实验目录](https://github.com/Elsa-is-My-Muse/PLC-PHY-Lab/blob/main/experiments/README.md)
-
-### [V2ICP Lab · VDV 261](https://github.com/Elsa-is-My-Muse/v2icp-lab)
-
-面向 **VDV 261 / V2ICP 学习与集成开发**的本地实验室：模拟 EVCC、加密字节中继和后台通过真实的 **IPv6、TLS 与 HTTP** 通信。浏览器仪表盘支持实时修改输入、单步收发、故障注入与脱敏报告导出，适合协议学习和集成实验。
-
-[源码与说明](https://github.com/Elsa-is-My-Muse/v2icp-lab/blob/master/README.md) · [快速上手](https://github.com/Elsa-is-My-Muse/v2icp-lab/blob/master/docs/quickstart.md) · [硬件接入](https://github.com/Elsa-is-My-Muse/v2icp-lab/blob/master/docs/hardware-integration.md) · [来源与局限](https://github.com/Elsa-is-My-Muse/v2icp-lab/blob/master/docs/sources-and-limitations.md)
-
-### [SE050E Crypto Middleware](https://github.com/Elsa-is-My-Muse/se050e-crypto-middleware)
-
-面向 **NXP SE050E** 安全芯片的可移植 **C99 密码学中间件**，提供 **PSA Crypto / Mbed TLS** 集成与 **AT32F435 + RT-Thread** 参考移植。覆盖会话和密钥管理、ECDSA 签名、可选 ECDH、明确的移植接口以及主机端验证。
-
-[源码与集成说明](https://github.com/Elsa-is-My-Muse/se050e-crypto-middleware/blob/main/README.md) · [CI 构建](https://github.com/Elsa-is-My-Muse/se050e-crypto-middleware/actions/workflows/ci.yml)
-
-### [Keil Builder](https://github.com/Elsa-is-My-Muse/keil_builder)
-
-用于 **Windows 平台 Keil MDK 构建自动化**的 Python 命令行工具，支持工程发现、目标选择、实时构建输出，以及构建日志与固件产物收集。
-
-[源码与使用说明](https://github.com/Elsa-is-My-Muse/keil_builder#readme)
-
-## 技术方向
-
-| 方向 | 技术与项目入口 |
-| --- | --- |
-| 嵌入式固件 | C / C++、ARM Cortex-M、STM32、AT32、RT-Thread、FreeRTOS · [SE050E 参考移植](https://github.com/Elsa-is-My-Muse/se050e-crypto-middleware) |
-| 充电通信 | ISO 15118、DIN 70121、OCPP、EVCC / SECC · [VDV 261 / V2ICP 实验室](https://github.com/Elsa-is-My-Muse/v2icp-lab) |
-| PLC 与信号分析 | HomePlug Green PHY、CP–PE、HackRF、GNU Radio、Python IQ 分析 · [PLC-PHY-Lab](https://github.com/Elsa-is-My-Muse/PLC-PHY-Lab) |
-| 密码学与安全芯片 | SE050E、PSA Crypto、Mbed TLS、密钥与证书 · [密码学中间件](https://github.com/Elsa-is-My-Muse/se050e-crypto-middleware) |
-| 构建与验证 | Python、CMake、GCC / Clang、GitHub Actions、主机端测试 · [Keil Builder](https://github.com/Elsa-is-My-Muse/keil_builder) |
-| 车辆控制与 CAN 分析 | Tesla Fleet API、官方签名代理、DBC 解码、JavaScript、Python · [MuseCAN Studio](https://github.com/Elsa-is-My-Muse/muse-can) |
-| 链上数据系统 | Python、FastAPI、PostgreSQL、Redis、Vue 3、Docker Compose · [Crypto Whale Monitor](https://github.com/Elsa-is-My-Muse/crypto-whale-monitor) |
+<p align='center'>
+  <a href='https://github.com/Elsa-is-My-Muse/ELSA_SEGGER_RTT'><img src='assets/rtt-waveforms.png' width='55%' alt='ELSA SEGGER RTT 调试工作台中的多通道波形'></a>
+  <a href='https://elsa-is-my-muse.github.io/muse-can/'><img src='assets/musecan-console.png' width='41%' alt='MuseCAN Studio 模拟特斯拉车主控制台'></a>
+</p>
 
 ## 完整仓库目录
 
-截至 **2026-12-04**，共有 **45 个公开仓库**：**9 个非 Fork 仓库**（含个人主页）和 **36 个 Fork 仓库**。
+截至 2026 年 12 月 12 日，共有 [49 个公开仓库](https://github.com/Elsa-is-My-Muse?tab=repositories)，其中 [13 个非 Fork 仓库](https://github.com/Elsa-is-My-Muse?tab=repositories&type=source)（含本主页）和 [36 个 Fork 仓库](https://github.com/Elsa-is-My-Muse?tab=repositories&type=fork)。
 
-[查看全部仓库](https://github.com/Elsa-is-My-Muse?tab=repositories) · [查看非 Fork 仓库](https://github.com/Elsa-is-My-Muse?tab=repositories&type=source) · [查看 Fork 仓库](https://github.com/Elsa-is-My-Muse?tab=repositories&type=fork)
+### 固件开发工具
 
-### 我的项目与实验
+**[ELSA SEGGER RTT](https://github.com/Elsa-is-My-Muse/ELSA_SEGGER_RTT)** · 用 Python 和 Qt 开发的调试工作台，可记录 J-Link RTT 或串口输出，绘制最多 8 个通道的波形，测量选中区间并导出 CSV。没有开发板也能[用模拟信号试跑](https://github.com/Elsa-is-My-Muse/ELSA_SEGGER_RTT#quick-start)。[使用手册](https://github.com/Elsa-is-My-Muse/ELSA_SEGGER_RTT/blob/main/docs/usage.md)
 
-| 仓库 | 内容与状态 |
-| --- | --- |
-| [muse-can](https://github.com/Elsa-is-My-Muse/muse-can) | 中英文特斯拉控制台、官方接口本地桥与 CAN/DBC 分析；预览版，实车兼容性待验证。 |
-| [crypto-whale-monitor](https://github.com/Elsa-is-My-Muse/crypto-whale-monitor) | 自部署巨鲸监控、观察型资金流向与稳定币分析、地址追踪及可恢复的 Telegram 通知。 |
-| [PLC-PHY-Lab](https://github.com/Elsa-is-My-Muse/PLC-PHY-Lab) | HomePlug Green PHY / CP–PE 学习实验室：GNU Radio 流程、离线 IQ 分析与实验记录。 |
-| [v2icp-lab](https://github.com/Elsa-is-My-Muse/v2icp-lab) | VDV 261 / V2ICP 实验：本地 EVCC、加密字节中继、模拟后台与浏览器仪表盘。 |
-| [se050e-crypto-middleware](https://github.com/Elsa-is-My-Muse/se050e-crypto-middleware) | 可移植的 NXP SE050E 密码学中间件与 PSA Crypto / Mbed TLS 集成。 |
-| [keil_builder](https://github.com/Elsa-is-My-Muse/keil_builder) | 用于 Windows 平台 Keil MDK 构建、日志与固件产物收集的 Python 工具。 |
-| [pcap_packs](https://github.com/Elsa-is-My-Muse/pcap_packs) | 小型抓包文件仓库，目前包含一个 PCAPNG 文件。 |
-| [elsa-cpp-standard-library](https://github.com/Elsa-is-My-Muse/elsa-cpp-standard-library) | 早期 C++ 仓库，目前为空。 |
-| [Elsa-is-My-Muse](https://github.com/Elsa-is-My-Muse/Elsa-is-My-Muse) | 当前的中英文工程作品主页与仓库目录。 |
+**[Firmware Release for VS Code](https://github.com/Elsa-is-My-Muse/vscode-firmware-release)** · 在 Windows 上从 VS Code 调用项目自带的 `build_release.bat`，识别固件版本并定位生成的 ZIP 包。界面支持英文、简体中文和繁体中文。[下载 VSIX](https://github.com/Elsa-is-My-Muse/vscode-firmware-release/releases/latest) · [中文配置说明](https://github.com/Elsa-is-My-Muse/vscode-firmware-release/blob/main/README.zh-CN.md)
+
+**[Keil Builder](https://github.com/Elsa-is-My-Muse/keil_builder)** · 在 Windows 命令行中查找 Keil MDK 工程，选择编译目标，收集固件文件和构建日志。
+
+**[C/C++ 编码规范](https://github.com/Elsa-is-My-Muse/user-c-cpp-style)** · 我在项目中使用的编码约定，涵盖大括号、模块前缀、英文注释与日志，以及如何保留源文件的原始编码。
+
+### 充电通信与硬件安全
+
+**[MCS Lab](https://github.com/Elsa-is-My-Muse/MCS)** · 在浏览器或 Python 中回放兆瓦充电场景，观察功率受限或故障恢复时的功率和累计电量曲线。这是教学模型，不是充电协议栈。[SECC 与 EVCC 参考笔记](https://elsa-is-my-muse.github.io/MCS/) · [快速上手](https://github.com/Elsa-is-My-Muse/MCS/blob/main/software/QUICKSTART.md)
+
+**[V2ICP Lab · VDV 261](https://github.com/Elsa-is-My-Muse/v2icp-lab)** · 通过 IPv6、TLS 和 HTTP 连接模拟 EVCC、中继和后台。在本地仪表盘中单步查看通信过程、注入故障并导出脱敏报告。[快速上手](https://github.com/Elsa-is-My-Muse/v2icp-lab/blob/master/docs/quickstart.md) · [硬件接入](https://github.com/Elsa-is-My-Muse/v2icp-lab/blob/master/docs/hardware-integration.md) · [适用范围](https://github.com/Elsa-is-My-Muse/v2icp-lab/blob/master/docs/sources-and-limitations.md)
+
+**[PLC-PHY-Lab](https://github.com/Elsa-is-My-Muse/PLC-PHY-Lab)** · 用 HackRF One 和 GNU Radio 采集 CP–PE 通路上的 HomePlug Green PHY 信号，离线分析 IQ 数据，对比实测频谱和信噪比。[实验目录](https://github.com/Elsa-is-My-Muse/PLC-PHY-Lab/blob/main/experiments/README.md) · [功率谱密度与信噪比实测](https://github.com/Elsa-is-My-Muse/PLC-PHY-Lab/blob/main/experiments/EXP-0025-current-psd-snr-offset/README.md)
+
+**[SE050E Crypto Middleware](https://github.com/Elsa-is-My-Muse/se050e-crypto-middleware)** · 面向 NXP SE050E 安全芯片的可移植 C99 密码学中间件，集成 PSA Crypto 和 Mbed TLS，提供基于 AT32F435 和 RT-Thread 的参考移植。[集成说明](https://github.com/Elsa-is-My-Muse/se050e-crypto-middleware/blob/main/README.md) · [CI 构建](https://github.com/Elsa-is-My-Muse/se050e-crypto-middleware/actions/workflows/ci.yml)
+
+### 车辆与数据工具
+
+**[MuseCAN Studio](https://github.com/Elsa-is-My-Muse/muse-can)** · 体验模拟特斯拉控制台，用 DBC 文件解码 CAN 报文并绘制信号曲线。实车控制使用 Tesla Fleet API，兼容性仍待车主验证。[在线体验](https://elsa-is-my-muse.github.io/muse-can/) · [下载](https://github.com/Elsa-is-My-Muse/muse-can/releases) · [车辆接入](https://github.com/Elsa-is-My-Muse/muse-can/blob/main/docs/tesla.zh-CN.md)
+
+**[Crypto Whale Monitor](https://github.com/Elsa-is-My-Muse/crypto-whale-monitor)** · 自部署的链上大额交易监控工具，可追踪交易所资金流向和稳定币事件、核对原始交易并发送 Telegram 告警。[浏览器演示](https://elsa-is-my-muse.github.io/crypto-whale-monitor/)仅使用模拟数据，不发送通知。[部署说明](https://github.com/Elsa-is-My-Muse/crypto-whale-monitor/blob/main/docs/DEPLOYMENT.md) · [数据来源与局限](https://github.com/Elsa-is-My-Muse/crypto-whale-monitor/blob/main/docs/DATA_AND_LIMITATIONS.md)
+
+**其他仓库：** [抓包样本](https://github.com/Elsa-is-My-Muse/pcap_packs) · [C++ 库（空仓库）](https://github.com/Elsa-is-My-Muse/elsa-cpp-standard-library) · [主页源码](https://github.com/Elsa-is-My-Muse/Elsa-is-My-Muse)
 
 ### Fork 与参考项目
 
-以下为上游项目的 Fork，按主题整理；原始作者与来源见各仓库的 Fork 信息。展开分类即可查看全部入口。
+以下仓库均 Fork 自其他开发者的项目。展开分类即可浏览，各仓库均标明了上游来源。
 
 <details>
 <summary><strong>EV 充电与能源系统</strong> · 12 个仓库</summary>
@@ -162,12 +123,8 @@
 
 </details>
 
-## 工程实践
-
-通过明确的移植接口隔离硬件相关代码，让构建与实验能够复现，并记录结果所依据的证据与局限。
-
 ## 交流与反馈
 
-欢迎围绕技术问题、集成反馈或合作想法，在对应项目中发起 Issue：
+遇到问题或需要讨论集成细节，欢迎在对应仓库提交 Issue。请尽量附上开发板型号、软件版本和一小段脱敏日志，方便我复现。
 
-[MuseCAN Studio](https://github.com/Elsa-is-My-Muse/muse-can/issues) · [PLC-PHY-Lab](https://github.com/Elsa-is-My-Muse/PLC-PHY-Lab/issues) · [V2ICP Lab](https://github.com/Elsa-is-My-Muse/v2icp-lab/issues) · [SE050E 中间件](https://github.com/Elsa-is-My-Muse/se050e-crypto-middleware/issues) · [Keil Builder](https://github.com/Elsa-is-My-Muse/keil_builder/issues)
+[RTT](https://github.com/Elsa-is-My-Muse/ELSA_SEGGER_RTT/issues) · [Firmware Release](https://github.com/Elsa-is-My-Muse/vscode-firmware-release/issues) · [MCS](https://github.com/Elsa-is-My-Muse/MCS/issues) · [V2ICP](https://github.com/Elsa-is-My-Muse/v2icp-lab/issues) · [MuseCAN](https://github.com/Elsa-is-My-Muse/muse-can/issues)

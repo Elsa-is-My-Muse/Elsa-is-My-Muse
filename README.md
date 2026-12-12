@@ -1,90 +1,51 @@
-![Elsa — Embedded software, EV charging, PLC / SDR, and secure elements](assets/profile-banner.svg)
-
 # Elsa · Embedded Software Engineer
 
-**EV charging communication · PLC / SDR experiments · Secure-element integration**
+**English** · [简体中文](README.zh-CN.md) · [Projects](#repository-directory) · [Forks](#forks-and-references)
 
-**English** · [简体中文](README.zh-CN.md)
+I write C and C++ firmware for EV charging systems, from MCU drivers and RTOS tasks to the messages exchanged between a vehicle and a charger. I also build tools to answer questions that come up at the bench: what changed in the waveform, where did the session stall, and which build was running?
 
-I develop embedded software for EV charging systems, from MCU drivers and RTOS applications to charging protocols and hardware security. My public work brings together protocol experiments, portable C middleware, signal-analysis tools, and practical build automation.
+**Try in your browser:** [Replay an MCS charging session](https://elsa-is-my-muse.github.io/MCS/software/demo.en.html) · [Explore a simulated Tesla](https://elsa-is-my-muse.github.io/muse-can/) · [Test alerts on sample transactions](https://elsa-is-my-muse.github.io/crypto-whale-monitor/)
 
-**Start here:** [MuseCAN Studio](https://github.com/Elsa-is-My-Muse/muse-can) · [Crypto Whale Monitor](https://github.com/Elsa-is-My-Muse/crypto-whale-monitor) · [PLC-PHY-Lab](https://github.com/Elsa-is-My-Muse/PLC-PHY-Lab) · [VDV 261 / V2ICP](https://github.com/Elsa-is-My-Muse/v2icp-lab) · [SE050E middleware](https://github.com/Elsa-is-My-Muse/se050e-crypto-middleware) · [Keil Builder](https://github.com/Elsa-is-My-Muse/keil_builder) · [Full project directory](#repository-directory)
-
-## Featured projects
-
-### [MuseCAN Studio](https://github.com/Elsa-is-My-Muse/muse-can)
-
-An original **English/Chinese Tesla owner console and CAN analysis workspace**, with 13 owner-control commands, an offline simulator, DBC decoding, signal charts and reproducible exports. Live operations use Tesla's official Fleet API and HTTPS signing proxy. **Preview: real-vehicle compatibility is awaiting owner validation.**
-
-[Live demo](https://elsa-is-my-muse.github.io/muse-can/) · [Source & quick start](https://github.com/Elsa-is-My-Muse/muse-can#readme) · [中文文档](https://github.com/Elsa-is-My-Muse/muse-can/blob/main/README.zh-CN.md) · [Download](https://github.com/Elsa-is-My-Muse/muse-can/releases) · [Connect your Tesla](https://github.com/Elsa-is-My-Muse/muse-can/blob/main/docs/tesla.en.md)
-
-[![MuseCAN Studio Tesla console — simulated vehicle](assets/musecan-console.png)](https://elsa-is-my-muse.github.io/muse-can/)
-
-### [Crypto Whale Monitor](https://github.com/Elsa-is-My-Muse/crypto-whale-monitor)
-
-A self-hosted **on-chain transaction intelligence system** built with **Python / FastAPI, Vue 3 / TypeScript, PostgreSQL, Redis and Docker Compose**. Connects to the official Whale Alert WebSocket, preserves transaction evidence, distinguishes observed exchange flows and stablecoin events, and delivers Telegram alerts through a durable retryable outbox. Includes watchlists, transaction-mediated address graphs, and explicitly uncalibrated attention scoring. English/Chinese UI, one-click alert recipes and a browser-only synthetic sandbox let visitors try the workflow before deployment.
-
-[Try the demo · no key needed](https://Elsa-is-My-Muse.github.io/crypto-whale-monitor/) · [Source & quick start](https://github.com/Elsa-is-My-Muse/crypto-whale-monitor#readme) · [中文文档](https://github.com/Elsa-is-My-Muse/crypto-whale-monitor/blob/main/README.zh-CN.md) · [Architecture & coverage](https://github.com/Elsa-is-My-Muse/crypto-whale-monitor/blob/main/docs/DATA_AND_LIMITATIONS.md) · [CI](https://github.com/Elsa-is-My-Muse/crypto-whale-monitor/actions/workflows/ci.yml)
-
-### [PLC-PHY-Lab](https://github.com/Elsa-is-My-Muse/PLC-PHY-Lab)
-
-A **HomePlug Green PHY / CP–PE learning lab** connecting RF front ends, HackRF One, GNU Radio, and offline IQ analysis. Includes subband capture flows, synthetic examples, and structured experiment records. Standard HomePlug Green PHY decoding is a future goal.
-
-[Source & overview](https://github.com/Elsa-is-My-Muse/PLC-PHY-Lab/blob/main/README.md) · [Learning plan](https://github.com/Elsa-is-My-Muse/PLC-PHY-Lab/blob/main/docs/LEARNING_PLAN.md) · [GNU Radio setup](https://github.com/Elsa-is-My-Muse/PLC-PHY-Lab/blob/main/sdr/README.md) · [Experiments](https://github.com/Elsa-is-My-Muse/PLC-PHY-Lab/blob/main/experiments/README.md)
-
-### [V2ICP Lab · VDV 261](https://github.com/Elsa-is-My-Muse/v2icp-lab)
-
-A local **VDV 261 / V2ICP learning and integration lab** with a simulated EVCC, an encrypted-byte relay, and a backend communicating over real **IPv6, TLS, and HTTP**. A browser dashboard supports live inputs, single-step exchanges, fault injection, and redacted report export. Intended for learning and integration experiments.
-
-[Source & overview](https://github.com/Elsa-is-My-Muse/v2icp-lab/blob/master/README.en.md) · [Quick start](https://github.com/Elsa-is-My-Muse/v2icp-lab/blob/master/docs/quickstart.md) · [Hardware integration](https://github.com/Elsa-is-My-Muse/v2icp-lab/blob/master/docs/hardware-integration.md) · [Scope & limitations](https://github.com/Elsa-is-My-Muse/v2icp-lab/blob/master/docs/sources-and-limitations.md)
-
-### [SE050E Crypto Middleware](https://github.com/Elsa-is-My-Muse/se050e-crypto-middleware)
-
-Portable **C99 middleware for the NXP SE050E** secure element, with **PSA Crypto / Mbed TLS** integration and an **AT32F435 + RT-Thread** reference port. Covers session and key management, ECDSA signing, optional ECDH, explicit port interfaces, and host-based validation.
-
-[Source & integration](https://github.com/Elsa-is-My-Muse/se050e-crypto-middleware/blob/main/README.en.md) · [CI builds](https://github.com/Elsa-is-My-Muse/se050e-crypto-middleware/actions/workflows/ci.yml)
-
-### [Keil Builder](https://github.com/Elsa-is-My-Muse/keil_builder)
-
-A **Python command-line tool for Keil MDK builds on Windows**. Automates project discovery and target selection, streams build output, and collects build logs and firmware artifacts.
-
-[Source & usage](https://github.com/Elsa-is-My-Muse/keil_builder#readme)
-
-## Technical focus
-
-| Area | Technologies & project entry points |
-| --- | --- |
-| Embedded firmware | C / C++, ARM Cortex-M, STM32, AT32, RT-Thread, FreeRTOS · [SE050E reference port](https://github.com/Elsa-is-My-Muse/se050e-crypto-middleware) |
-| Charging communication | ISO 15118, DIN 70121, OCPP, EVCC / SECC · [VDV 261 / V2ICP lab](https://github.com/Elsa-is-My-Muse/v2icp-lab) |
-| PLC & signal analysis | HomePlug Green PHY, CP–PE, HackRF, GNU Radio, Python IQ analysis · [PLC-PHY-Lab](https://github.com/Elsa-is-My-Muse/PLC-PHY-Lab) |
-| Cryptography | SE050E, PSA Crypto, Mbed TLS, keys and certificates · [Crypto middleware](https://github.com/Elsa-is-My-Muse/se050e-crypto-middleware) |
-| Build & verification | Python, CMake, GCC / Clang, GitHub Actions, host-based tests · [Keil Builder](https://github.com/Elsa-is-My-Muse/keil_builder) |
-| Vehicle controls & CAN analysis | Tesla Fleet API, official signing proxy, DBC decoding, JavaScript, Python · [MuseCAN Studio](https://github.com/Elsa-is-My-Muse/muse-can) |
-| On-chain data systems | Python, FastAPI, PostgreSQL, Redis, Vue 3, Docker Compose · [Crypto Whale Monitor](https://github.com/Elsa-is-My-Muse/crypto-whale-monitor) |
+<p align='center'>
+  <a href='https://github.com/Elsa-is-My-Muse/ELSA_SEGGER_RTT'><img src='assets/rtt-waveforms.png' width='55%' alt='ELSA SEGGER RTT workbench with multiple waveform channels'></a>
+  <a href='https://elsa-is-my-muse.github.io/muse-can/'><img src='assets/musecan-console.png' width='41%' alt='MuseCAN Studio owner console with a simulated Tesla'></a>
+</p>
 
 ## Repository directory
 
-As of **2026-12-04**: **45 public repositories**, including **9 standalone repositories** (with this profile) and **36 forks**.
+[49 public repositories](https://github.com/Elsa-is-My-Muse?tab=repositories) as of December 12, 2026: [13 non-forks](https://github.com/Elsa-is-My-Muse?tab=repositories&type=source) including this profile, and [36 forks](https://github.com/Elsa-is-My-Muse?tab=repositories&type=fork).
 
-[All repositories](https://github.com/Elsa-is-My-Muse?tab=repositories) · [Standalone repositories](https://github.com/Elsa-is-My-Muse?tab=repositories&type=source) · [Forks](https://github.com/Elsa-is-My-Muse?tab=repositories&type=fork)
+### Firmware tools
 
-### My projects & experiments
+**[ELSA SEGGER RTT](https://github.com/Elsa-is-My-Muse/ELSA_SEGGER_RTT)** · Record J-Link RTT or serial output and plot up to eight channels in a Python/Qt workbench. Measure a selected interval and export the samples to CSV. The [synthetic demo](https://github.com/Elsa-is-My-Muse/ELSA_SEGGER_RTT#quick-start) runs without a board. [User guide](https://github.com/Elsa-is-My-Muse/ELSA_SEGGER_RTT/blob/main/docs/usage.md)
 
-| Repository | Purpose & status |
-| --- | --- |
-| [muse-can](https://github.com/Elsa-is-My-Muse/muse-can) | Bilingual Tesla console, official-API local bridge and CAN/DBC explorer; preview, awaiting owner validation. |
-| [crypto-whale-monitor](https://github.com/Elsa-is-My-Muse/crypto-whale-monitor) | Self-hosted whale monitoring, observed exchange/stablecoin analytics, watchlists, and durable Telegram notifications. |
-| [PLC-PHY-Lab](https://github.com/Elsa-is-My-Muse/PLC-PHY-Lab) | HomePlug Green PHY / CP–PE learning lab: GNU Radio flows, offline IQ analysis, and experiment notes. |
-| [v2icp-lab](https://github.com/Elsa-is-My-Muse/v2icp-lab) | VDV 261 / V2ICP experiments with a local EVCC, encrypted-byte relay, backend, and browser dashboard. |
-| [se050e-crypto-middleware](https://github.com/Elsa-is-My-Muse/se050e-crypto-middleware) | Portable NXP SE050E cryptographic middleware with PSA Crypto / Mbed TLS integration. |
-| [keil_builder](https://github.com/Elsa-is-My-Muse/keil_builder) | Python automation for Keil MDK builds, logs, and firmware artifacts on Windows. |
-| [pcap_packs](https://github.com/Elsa-is-My-Muse/pcap_packs) | Small packet-capture collection; currently contains one PCAPNG file. |
-| [elsa-cpp-standard-library](https://github.com/Elsa-is-My-Muse/elsa-cpp-standard-library) | Early C++ repository; currently empty. |
-| [Elsa-is-My-Muse](https://github.com/Elsa-is-My-Muse/Elsa-is-My-Muse) | This bilingual engineering portfolio and repository directory. |
+**[Firmware Release for VS Code](https://github.com/Elsa-is-My-Muse/vscode-firmware-release)** · Run a Windows project's `build_release.bat` from VS Code, detect the firmware version and locate the resulting ZIP. Available in English, Simplified Chinese and Traditional Chinese. [Download the VSIX](https://github.com/Elsa-is-My-Muse/vscode-firmware-release/releases/latest) · [Project setup](https://github.com/Elsa-is-My-Muse/vscode-firmware-release#project-setup)
 
-### Upstream forks & references
+**[Keil Builder](https://github.com/Elsa-is-My-Muse/keil_builder)** · Find Keil MDK projects, select a build target and collect firmware files and logs from the Windows command line.
 
-Forks are grouped by subject below. Each repository identifies its upstream project and authors. Expand a category to browse every link.
+**[C/C++ coding conventions](https://github.com/Elsa-is-My-Muse/user-c-cpp-style)** · My rules for braces, module prefixes, English comments and logs, and preserving each file's source encoding.
+
+### EV charging and hardware security
+
+**[MCS Lab](https://github.com/Elsa-is-My-Muse/MCS)** · Replay a Megawatt Charging System scenario in a browser or Python. Follow the power and energy curves as a limit takes effect or a fault clears. This is a teaching model, not a protocol stack. [SECC and EVCC notes](https://elsa-is-my-muse.github.io/MCS/index.en.html) · [Quick start](https://github.com/Elsa-is-My-Muse/MCS/blob/main/software/QUICKSTART.en.md)
+
+**[V2ICP Lab · VDV 261](https://github.com/Elsa-is-My-Muse/v2icp-lab)** · Step through exchanges between a simulated EVCC, a relay and a backend over IPv6, TLS and HTTP. Introduce faults and export redacted reports from the local dashboard. [Quick start](https://github.com/Elsa-is-My-Muse/v2icp-lab/blob/master/docs/quickstart.md) · [Hardware integration](https://github.com/Elsa-is-My-Muse/v2icp-lab/blob/master/docs/hardware-integration.md) · [Scope](https://github.com/Elsa-is-My-Muse/v2icp-lab/blob/master/docs/sources-and-limitations.md)
+
+**[PLC-PHY-Lab](https://github.com/Elsa-is-My-Muse/PLC-PHY-Lab)** · Study HomePlug Green PHY signals on the CP–PE path with HackRF One, GNU Radio and offline IQ analysis. Compare measured spectra and signal-to-noise ratios. [Experiment log](https://github.com/Elsa-is-My-Muse/PLC-PHY-Lab/blob/main/experiments/README.md) · [PSD and SNR measurements](https://github.com/Elsa-is-My-Muse/PLC-PHY-Lab/blob/main/experiments/EXP-0025-current-psd-snr-offset/README.md)
+
+**[SE050E Crypto Middleware](https://github.com/Elsa-is-My-Muse/se050e-crypto-middleware)** · Portable C99 middleware for the NXP SE050E secure element. Integrates with PSA Crypto and Mbed TLS, with an AT32F435 and RT-Thread reference port. [Integration guide](https://github.com/Elsa-is-My-Muse/se050e-crypto-middleware/blob/main/README.en.md) · [CI builds](https://github.com/Elsa-is-My-Muse/se050e-crypto-middleware/actions/workflows/ci.yml)
+
+### Vehicle and data tools
+
+**[MuseCAN Studio](https://github.com/Elsa-is-My-Muse/muse-can)** · Explore a simulated Tesla, decode CAN frames with DBC files and chart signals. Live controls use the Tesla Fleet API. Real-vehicle compatibility still needs owner validation. [Demo](https://elsa-is-my-muse.github.io/muse-can/) · [Downloads](https://github.com/Elsa-is-My-Muse/muse-can/releases) · [Vehicle setup](https://github.com/Elsa-is-My-Muse/muse-can/blob/main/docs/tesla.en.md)
+
+**[Crypto Whale Monitor](https://github.com/Elsa-is-My-Muse/crypto-whale-monitor)** · Track exchange flows and stablecoin events, inspect the underlying transactions and send Telegram alerts from a self-hosted dashboard. The [browser demo](https://elsa-is-my-muse.github.io/crypto-whale-monitor/) uses synthetic data and sends no notifications. [Deployment](https://github.com/Elsa-is-My-Muse/crypto-whale-monitor/blob/main/docs/DEPLOYMENT.md) · [Data limitations](https://github.com/Elsa-is-My-Muse/crypto-whale-monitor/blob/main/docs/DATA_AND_LIMITATIONS.md)
+
+**Also on GitHub:** [Packet captures](https://github.com/Elsa-is-My-Muse/pcap_packs) · [C++ library (empty)](https://github.com/Elsa-is-My-Muse/elsa-cpp-standard-library) · [Profile source](https://github.com/Elsa-is-My-Muse/Elsa-is-My-Muse)
+
+### Forks and references
+
+These are forks of other developers' projects. Expand a topic to browse them. Each repository links to its upstream source.
 
 <details>
 <summary><strong>EV charging & energy systems</strong> · 12 repositories</summary>
@@ -162,12 +123,8 @@ Forks are grouped by subject below. Each repository identifies its upstream proj
 
 </details>
 
-## Engineering approach
-
-I keep hardware-specific code behind explicit port interfaces, make builds and experiments reproducible, and document the evidence and limitations behind results.
-
 ## Get in touch
 
-For technical questions, integration feedback, or collaboration, open an issue in the relevant project:
+For a bug or integration question, open an issue in the relevant repository. A board model, software version and short log with sensitive details removed help me reproduce the problem.
 
-[MuseCAN Studio](https://github.com/Elsa-is-My-Muse/muse-can/issues) · [PLC-PHY-Lab](https://github.com/Elsa-is-My-Muse/PLC-PHY-Lab/issues) · [V2ICP Lab](https://github.com/Elsa-is-My-Muse/v2icp-lab/issues) · [SE050E middleware](https://github.com/Elsa-is-My-Muse/se050e-crypto-middleware/issues) · [Keil Builder](https://github.com/Elsa-is-My-Muse/keil_builder/issues)
+[RTT](https://github.com/Elsa-is-My-Muse/ELSA_SEGGER_RTT/issues) · [Firmware Release](https://github.com/Elsa-is-My-Muse/vscode-firmware-release/issues) · [MCS](https://github.com/Elsa-is-My-Muse/MCS/issues) · [V2ICP](https://github.com/Elsa-is-My-Muse/v2icp-lab/issues) · [MuseCAN](https://github.com/Elsa-is-My-Muse/muse-can/issues)
